@@ -2,11 +2,11 @@
 
 `aion install PACKAGE[:VERSION]`
 
-## Example: Install Java (Eclipse's OpenJDK distribution), specifying version 11.
+**Example:** Install Java (Eclipse's OpenJDK distribution), specifying version 11.
 
 `aion install java-temurin-jre:11`
 
-## Example: Do a dry run (don't install, just get size, dependency, and conflict information).
+**Example:** Do a dry run (don't install, just get size, dependency, and conflict information).
 
 `aion install java-temurin-jre:11 --dry`
 
@@ -34,7 +34,7 @@ jeofetch:1          jeofetch
 
 `aion path update PACKAGE[:VERSION] ...COMMANDS`
 
-## Example: Updating the "javac" command to JDK 17.
+**Example:** Updating the "javac" command to JDK 17.
 
 `aion path update java-temurin-jdk:17 javac`
 
@@ -46,7 +46,7 @@ Now, when you run `javac -version` you'll get "javac 17".
 
 _**Note:** Aion can automatically install the requested package with the `--auto` flag._
 
-## Example: Run a command with Python 3 and FFMpeg on the path, installing if necessary.
+**Example:** Run a command with Python 3 and FFMpeg on the path, installing if necessary.
 
 `aion run --auto python:3,ffmpeg "python --version && ffmpeg -hide_banner"`
 
