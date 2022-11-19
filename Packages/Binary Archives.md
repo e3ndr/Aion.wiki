@@ -1,4 +1,4 @@
-# Packager / Binary Archives
+# Packages / Binary Archives
 
 All Aion packages must be served through an archive, usually `.zip` or `.tar.gz`.
 
