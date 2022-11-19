@@ -1,8 +1,6 @@
-# Packages / Binary Archives
-
 All Aion packages must be served through an archive, usually `.zip` or `.tar.gz`.
 
-## Extracting
+# Extracting
 
 If you wish to extract a specific subfolder, then you can do so with `extract.base`.
 
@@ -14,7 +12,7 @@ An example of this is Temurin's JRE [P]ackage, who's builds are packaged into su
 }
 ```
 
-## Filtering the extracted files
+# Filtering the extracted files
 
 If you wish, you can slim-up your package's final installation size by using the `extract.keep` and `extract.discard` filters.
 
