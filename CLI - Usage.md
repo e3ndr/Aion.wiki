@@ -42,13 +42,13 @@ Now, when you run `javac -version` you'll get "javac 17".
 
 # Running a command with a specific path environment
 
-`aion run ...PACKAGE[:VERSION] COMMAND`
+`aion run [-p=PACKAGE[:VERSION]]... COMMAND`
 
-_**Note:** Aion can automatically install the requested package with the `--auto` flag._
+_**Note:** Aion can automatically install the requested package with the `--auto-install` flag._
 
 **Example:** Run a command with Python 3 and FFMpeg on the path, installing if necessary.
 
-`aion run --auto python:3,ffmpeg "python --version && ffmpeg -hide_banner"`
+`aion run --auto-install -p python:3,ffmpeg "python --version && ffmpeg -hide_banner"`
 
 ```
 Python 3.10.8
