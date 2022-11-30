@@ -1,4 +1,16 @@
-All Aion packages must be served through an archive, usually `.zip` or `.tar.gz`.
+All Aion packages must be served through an archive which is then extracted using the below rules and moved into the proper location.
+
+# Archive Formats
+
+Aion supports the following formats through Apache's `commons-compress` library:
+
+| Name       | Extension |
+| ---------- | --------- |
+| Tar (Gzip) | `.tar.gz` |
+| Tar (XZ)   | `.tar.xz` |
+| Tar        | `.tar`    |
+| 7-Zip      | `.7z`     |
+| Zip        | `.zip`    |
 
 # Extracting
 
